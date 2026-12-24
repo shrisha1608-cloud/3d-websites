@@ -420,10 +420,10 @@ export const projects: ProjectItem[] = [
     ],
     screenshots: [
       {
-        src: '/shots/sovereign-ai-login.png',
+        src: '/shots/sovereign-ai-workbench.png',
         width: 1024,
         height: 576,
-        caption: 'Sovereign AI Workbench sign-in portal with on-premise deployment notice',
+        caption: 'Sovereign AI Workbench interface for asking grounded questions across industrial manuals using local models',
       },
     ],
   },
