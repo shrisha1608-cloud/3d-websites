@@ -30,11 +30,9 @@ function savedView(): string | null {
 
 /**
  * The Journey:
- * 1. Initial Home load stays 100% lightweight (no Three.js / WebGL).
- * 2. When the visitor scrolls towards #journey, IntersectionObserver dynamically
- *    imports the 3D chunk and activates the immersive 7-island 3D scene.
- * 3. Visitors who prefer reduced motion, lack WebGL2, or click "Skip 3D" get the
- *    8-chapter horizontal timeline.
+ * Defaults strictly to the 8-chapter horizontal timeline (zero Three.js / WebGL loaded).
+ * The 3D floating-island world loads ONLY when the visitor explicitly clicks
+ * "Explore in 3D" or "Launch 3D Journey".
  */
 export function JourneySection() {
   const prefersReduced = Boolean(useReducedMotion());
@@ -44,31 +42,10 @@ export function JourneySection() {
   const switched = useRef(false);
   const [failed, setFailed] = useState(false);
   const [choice, setChoice] = useState(savedView);
-  const [approached, setApproached] = useState(false);
 
   const possible = !failed && hasWebGL();
-  // Activate 3D when approaching #journey (unless user chose '2d' or prefers reduced motion),
-  // or immediately when user explicitly chooses '3d'.
-  const in3D =
-    possible &&
-    (choice === '3d' || (choice !== '2d' && !prefersReduced && approached));
-
-  // Prefetch and trigger 3D only once the visitor scrolls toward the Journey section.
-  useEffect(() => {
-    const el = section.current;
-    if (!el || !possible || choice === '2d' || prefersReduced || approached) return;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) return;
-        observer.disconnect();
-        void import('../components/journey/world/JourneyWorld');
-        setApproached(true);
-      },
-      { rootMargin: '40% 0px' }
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [possible, choice, prefersReduced, approached]);
+  // Never auto-switch into 3D on scroll: only open 3D when the visitor explicitly asks for it.
+  const in3D = possible && choice === '3d';
 
   const choose = useCallback((view: '3d' | '2d') => {
     switched.current = true;

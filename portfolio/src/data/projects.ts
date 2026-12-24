@@ -375,7 +375,7 @@ export const projects: ProjectItem[] = [
     now: 'Full-stack workbench with local embedding search, background indexing, citation checking, anomaly detection, and signed audit logs.',
     next: 'Live evaluation with local Ollama/LLaVA models and TLS reverse-proxy deployment.',
     githubUrl: 'https://github.com/shrisha1608-cloud/sovereign-ai-workbench',
-    liveUrl: '',
+    liveUrl: 'https://sovereign-ai-workbench-ten.vercel.app',
     highlights: [
       { value: '175', label: 'backend tests passing on SQLite & PostgreSQL 16' },
       { value: '112 / 112', label: 'browser checks passing (desktop & mobile)' },
