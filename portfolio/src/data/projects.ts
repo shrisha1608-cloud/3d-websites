@@ -374,7 +374,7 @@ export const projects: ProjectItem[] = [
       'Uploads and indexes PDF, Word, Excel, CSV, text, and scanned documents locally using a bundled 23 MB Apache-2.0 embedding model. Streamed answers cite exact passages, withhold unsupported claims, and require manager approval before any suggestion becomes a work order.',
     now: 'Full-stack workbench with local embedding search, background indexing, citation checking, anomaly detection, and signed audit logs.',
     next: 'Live evaluation with local Ollama/LLaVA models and TLS reverse-proxy deployment.',
-    githubUrl: '',
+    githubUrl: 'https://github.com/shrisha1608-cloud/sovereign-ai-workbench',
     liveUrl: '',
     highlights: [
       { value: '175', label: 'backend tests passing on SQLite & PostgreSQL 16' },
@@ -442,7 +442,8 @@ export const experiments: ExperimentItem[] = [
     tags: ['Three.js', 'React', 'WebGL', 'Procedural 3D'],
     description:
       'A scroll-driven 3D kitchen where a dough ball stretches, gets sauced, topped, and baked inside a brick oven — with six interactive ingredients and three 3D pizzas.',
-    liveUrl: '/3d/forno-3d/index.html',
+    liveUrl: 'https://forno-3d-shrisha-1608.vercel.app',
+    githubUrl: 'https://github.com/shrisha1608-cloud/3d-websites/tree/main/forno-3d',
     preview: '/shots/forno-3d-hero.jpg',
   },
   {
@@ -452,6 +453,7 @@ export const experiments: ExperimentItem[] = [
     tags: ['Three.js', 'WebGL', 'GLSL Shaders', 'Procedural Geometry'],
     description:
       'A real-time 3D horology exhibition deconstructing a working mechanical watch — animated going train, escapement, balance wheel, hairspring, hotspots, and live material finishes.',
-    liveUrl: '/3d/anatomy-of-time/index.html',
+    liveUrl: 'https://anatomy-of-time-shrisha-1608.vercel.app',
+    githubUrl: 'https://github.com/shrisha1608-cloud/3d-websites/tree/main/anatomy-of-time',
   },
 ];

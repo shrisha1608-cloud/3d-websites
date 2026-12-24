@@ -179,17 +179,29 @@ export function ProjectsSection() {
                       <p className="mt-2 text-[15px] leading-relaxed text-muted">{e.description}</p>
                       <p className="mt-3 text-small text-muted">{e.tags.join(', ')}</p>
                     </div>
-                    {e.liveUrl && (
-                      <div className="mt-5">
-                        <a
-                          href={e.liveUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="btn btn-ghost btn-sm group"
-                        >
-                          Open 3D Site
-                          <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
-                        </a>
+                    {(e.liveUrl || e.githubUrl) && (
+                      <div className="mt-5 flex flex-wrap gap-2.5">
+                        {e.liveUrl && (
+                          <a
+                            href={e.liveUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn btn-ghost btn-sm group"
+                          >
+                            Open 3D Site
+                            <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+                          </a>
+                        )}
+                        {e.githubUrl && (
+                          <a
+                            href={e.githubUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn btn-ghost btn-sm"
+                          >
+                            GitHub
+                          </a>
+                        )}
                       </div>
                     )}
                   </div>
