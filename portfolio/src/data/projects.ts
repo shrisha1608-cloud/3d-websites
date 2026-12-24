@@ -418,7 +418,14 @@ export const projects: ProjectItem[] = [
       'Production TLS reverse-proxy configuration',
       'Broader multilingual document search support',
     ],
-    screenshots: [],
+    screenshots: [
+      {
+        src: '/shots/sovereign-ai-login.png',
+        width: 1024,
+        height: 576,
+        caption: 'Sovereign AI Workbench sign-in portal with on-premise deployment notice',
+      },
+    ],
   },
 ];
 
@@ -455,5 +462,6 @@ export const experiments: ExperimentItem[] = [
       'A real-time 3D horology exhibition deconstructing a working mechanical watch — animated going train, escapement, balance wheel, hairspring, hotspots, and live material finishes.',
     liveUrl: 'https://anatomy-of-time.vercel.app',
     githubUrl: 'https://github.com/shrisha1608-cloud/3d-websites/tree/main/anatomy-of-time',
+    preview: '/shots/anatomy-of-time-hero.png',
   },
 ];
