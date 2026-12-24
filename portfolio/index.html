@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shri Hari Varshaa Kumar — Learning. Building. Exploring.</title>
+    <meta
+      name="description"
+      content="Portfolio of Shri Hari Varshaa Kumar — AI & Data Science student at SKCET, Coimbatore. Learning, building, and exploring AI systems, agents, and software."
+    />
+    <meta name="theme-color" content="#0A1A21" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Shri Hari Varshaa Kumar — Portfolio" />
+    <meta
+      property="og:description"
+      content="AI & Data Science student at SKCET, Coimbatore — turning curiosity into code, ideas into projects, and learning into something useful."
+    />
+    <meta property="og:image" content="/og-image.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Shri Hari Varshaa Kumar — Portfolio" />
+    <meta
+      name="twitter:description"
+      content="AI & Data Science student at SKCET, Coimbatore — turning curiosity into code, ideas into projects, and learning into something useful."
+    />
+    <meta name="twitter:image" content="/og-image.jpg" />
+
+    <!-- JSON-LD Person Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Shri Hari Varshaa Kumar",
+        "jobTitle": "AI & Data Science Student and Full-Stack Builder",
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "Sri Krishna College of Engineering and Technology" },
+        "email": "mailto:shrisha1608@gmail.com",
+        "sameAs": [
+          "https://github.com/shrisha1608-cloud",
+          "https://www.linkedin.com/in/shri-hari-varshaa-kumar-94994637b/"
+        ],
+        "knowsAbout": ["Retrieval-Augmented Generation", "Large Language Models", "Data Science", "Full-Stack Development"]
+      }
+    </script>
+
+    <!-- Set the theme before first paint, and fetch the matching hero picture early -->
+    <script>
+      (function () {
+        var theme = 'dark';
+        try {
+          if (localStorage.getItem('shvk-theme') === 'light') theme = 'light';
+        } catch (e) {}
+        document.documentElement.className = theme;
+        if (location.pathname !== '/') return;
+        var link = document.createElement('link');
+        link.rel = 'preload';
+        link.as = 'image';
+        link.type = 'image/webp';
+        link.setAttribute('fetchpriority', 'high');
+        link.href = '/hero/' + theme + (matchMedia('(max-width: 767px), (max-aspect-ratio: 1/1)').matches ? '-phone' : '-desktop') + '.webp';
+        document.head.appendChild(link);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
