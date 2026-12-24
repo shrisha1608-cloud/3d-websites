@@ -442,7 +442,7 @@ export const experiments: ExperimentItem[] = [
     tags: ['Three.js', 'React', 'WebGL', 'Procedural 3D'],
     description:
       'A scroll-driven 3D kitchen where a dough ball stretches, gets sauced, topped, and baked inside a brick oven — with six interactive ingredients and three 3D pizzas.',
-    liveUrl: 'https://forno-3d-shrisha-1608.vercel.app',
+    liveUrl: 'https://forno-3d.vercel.app',
     githubUrl: 'https://github.com/shrisha1608-cloud/3d-websites/tree/main/forno-3d',
     preview: '/shots/forno-3d-hero.jpg',
   },
@@ -453,7 +453,7 @@ export const experiments: ExperimentItem[] = [
     tags: ['Three.js', 'WebGL', 'GLSL Shaders', 'Procedural Geometry'],
     description:
       'A real-time 3D horology exhibition deconstructing a working mechanical watch — animated going train, escapement, balance wheel, hairspring, hotspots, and live material finishes.',
-    liveUrl: 'https://anatomy-of-time-shrisha-1608.vercel.app',
+    liveUrl: 'https://anatomy-of-time.vercel.app',
     githubUrl: 'https://github.com/shrisha1608-cloud/3d-websites/tree/main/anatomy-of-time',
   },
 ];
